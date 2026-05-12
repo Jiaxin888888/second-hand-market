@@ -1,0 +1,14 @@
+com\example\market\ProductStore.class
+com\example\market\UserProfileServlet.class
+com\example\market\Database.class
+com\example\market\UserSession.class
+com\example\market\UserProductServlet.class
+com\example\market\AdminProductServlet.class
+com\example\market\Product.class
+com\example\market\AppInitializer.class
+com\example\market\MessageServlet.class
+com\example\market\UserAuthServlet.class
+com\example\market\AdminSession.class
+com\example\market\ProductServlet.class
+com\example\market\AdminAuthServlet.class
+com\example\market\PageServlet.class
